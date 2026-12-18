@@ -1,5 +1,4 @@
-<img src="./wave.svg" alt="Waving hand - I am Prashanth K" width="100%" />
-
+# <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" alt="Waving hand"/> ,I am Prashanth K
 **3rd-Year AI & ML Undergraduate** | Sapthagiri NPS University (Bengaluru) · Building practical ML pipelines, web apps, and developer tools.
 
 ## 🌐 Connect
