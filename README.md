@@ -1,4 +1,4 @@
-# 👋 PRASHANTH K
+# <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" alt="Waving hand"/> I am Prashanth K
 **3rd-Year AI & ML Undergraduate** | Sapthagiri NPS University (Bengaluru) · Building practical ML pipelines, web apps, and developer tools.
 
 ## 🌐 Connect
@@ -18,9 +18,13 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white)
 
 ## 📊 GitHub Overview
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=prashanth2031&theme=blue-green&hide_border=false&include_all_commits=false&count_private=false)
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=prashanth2031&theme=blue-green&hide_border=false)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=prashanth2031&theme=blue-green&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=prashanth2031&theme=blue-green&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats" />
+  <br/>
+  <img src="https://streak-stats.demolab.com/?user=prashanth2031&theme=blue-green&hide_border=false" alt="GitHub Streak" />
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prashanth2031&theme=blue-green&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
+</p>
 
 ### 🔝 Top Contributed Repositories
 ![Top Contributed Repo](https://github-contributor-stats.vercel.app/api?username=prashanth2031&limit=5&theme=dark&combine_all_yearly_contributions=true)
